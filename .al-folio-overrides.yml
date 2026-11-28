@@ -1,0 +1,10 @@
+---
+version: 1
+overrides:
+  _sass/_typography.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_typography.scss
+    upstream_sha256: 60a42f389e7b7f4166a5e10d326458a7d896a8a94d1b2f27f50cd5f1f5131cc5
+    local_sha256: 13a954e67c1773d6186966ba575dc031129ef452ddbb387fc43400e436cd36f3
+    acknowledged_at: '2026-11-28'

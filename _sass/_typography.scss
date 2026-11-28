@@ -1,0 +1,29 @@
+html[dir="rtl"] {
+  font-family: "Vazirmatn", sans-serif;
+  text-align: right;
+}
+
+html[dir="rtl"] body,
+body[dir="rtl"] {
+  font-family: "Vazirmatn", sans-serif;
+  text-align: right;
+}
+
+html[dir="rtl"] p,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] article,
+html[dir="rtl"] main {
+  text-align: right;
+}
+
+/* Keep code blocks LTR so syntax & operators stay readable */
+html[dir="rtl"] pre,
+html[dir="rtl"] code,
+html[dir="rtl"] .highlight,
+html[dir="rtl"] .highlighter-rouge {
+  direction: ltr;
+  text-align: left;
+}
