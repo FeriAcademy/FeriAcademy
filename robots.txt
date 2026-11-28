@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://FeriAcademy.github.io//sitemap.xml
+Sitemap: https://feriacademy.github.io/sitemap.xml
