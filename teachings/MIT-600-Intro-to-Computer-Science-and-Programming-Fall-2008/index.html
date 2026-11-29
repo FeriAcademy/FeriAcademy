@@ -1,0 +1,606 @@
+<!DOCTYPE html> <html lang="fa" dir="rtl"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> مقدمه‌ای بر علوم کامپیوتر و برنامه‌نویسی (پاییز ۲۰۰۸) | آکادمی پروفسور فری </title> <meta name="author" content=" "> <meta name="description" content="دوره جامع و پایه علوم کامپیوتر و برنامه‌نویسی پایتون با تمرکز بر تفکر محاسباتی، الگوریتم‌ها و شبیه‌سازی، تدریس‌شده توسط پروفسور اریک گریمسون و پروفسور جان گوتاگ در MIT."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&amp;family=Roboto:300,400,500,700&amp;family=Lalezar&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://feriacademy.github.io/teachings/MIT-600-Intro-to-Computer-Science-and-Programming-Fall-2008/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <link rel="stylesheet" href="/assets/al_rtl/css/rtl.css"> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> آکادمی پروفسور فری </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">درباره ما </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">وبلاگ </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">پروژه‌ها </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">کدها </a> </li> <li class="nav-item "> <a class="nav-link" href="/courses/">دوره‌ها </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">مقالات </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">منابع </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/news/">تازه‌ها</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/books/">کتابها</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/blog/">وبلاگ</a> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">مقدمه‌ای بر علوم کامپیوتر و برنامه‌نویسی (پاییز ۲۰۰۸)</h1> <p class="post-description">دوره جامع و پایه علوم کامپیوتر و برنامه‌نویسی پایتون با تمرکز بر تفکر محاسباتی، الگوریتم‌ها و شبیه‌سازی، تدریس‌شده توسط پروفسور اریک گریمسون و پروفسور جان گوتاگ در MIT.</p> </header> <article> <div class="course"> <p><img src="/assets/img/courses/mit-600-intro-to-cs.webp" alt="MIT 6.00" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;"></p> <p>به دوره <strong>MIT 6.00: مقدمه علوم کامپیوتر و برنامه‌نویسی (پاییز ۲۰۰۸)</strong> خوش آمدید؛ دوره‌ای که خیلی‌ها آن را یکی از جامع‌ترین و ماندگارترین دوره‌های پایه علوم کامپیوتر می‌دانند که تا حالا ضبط شده است.</p> <p>این دوره را اساتید افسانه‌ای MIT، <strong>اریک گریمسون (Eric Grimson)</strong> و <strong>جان گوتاگ (John Guttag)</strong> تدریس می‌کنند و مخصوص تازه‌کارهایی طراحی شده که تجربه برنامه‌نویسی خیلی کمی دارند یا اصلاً کدنویسی نکرده‌اند. تمرکز 6.00 به جای آموزش صرفِ سینتکس (قواعد نوشتاری زبان)، روی <strong>تفکر محاسباتی (Computational Thinking)</strong> واقعی است؛ یعنی به شما یاد می‌دهد چطور مسائل دنیای واقعی را مدل‌سازی کنید و برای حل آن‌ها برنامه‌های پایتون تمیز و بهینه بنویسید.</p> <p>سرفصل‌های این ۲۴ جلسه، شما را در یک مسیر جامع از مفاهیم کاملاً مبتدی تا مدل‌سازی‌های پیشرفته و شبیه‌سازی‌های آماری پیش می‌برد:</p> <table> <thead> <tr> <th>ویژگی</th> <th>جزئیات</th> </tr> </thead> <tbody> <tr> <td><strong>مؤسسه</strong></td> <td>مؤسسه فناوری ماساچوست (MIT)</td> </tr> <tr> <td><strong>کد درس</strong></td> <td>6.00 (پاییز ۲۰۰۸)</td> </tr> <tr> <td><strong>اساتید</strong></td> <td>پروفسور اریک گریمسون و پروفسور جان گوتاگ</td> </tr> <tr> <td><strong>زبان اصلی</strong></td> <td>پایتون (Python)</td> </tr> <tr> <td><strong>پیش‌نیازها</strong></td> <td>ندارد (مناسب برای مبتدی‌ها، هرچند آشنایی با جبر دبیرستان کمک‌کننده است)</td> </tr> </tbody> </table> <hr> <div class="video-series" dir="ltr"> <div class="video-player"> <iframe id="series-player" src="https://www.youtube.com/embed/k6U-i4gXkLM?rel=0" title="جلسه ۱: برنامه‌نویسی پویا، مموایزیشن و بهینه‌سازی" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe> </div> <ol class="series-list" data-target="series-player"> <li> <a href="#" data-vid="k6U-i4gXkLM" data-title="جلسه ۱: برنامه‌نویسی پویا، مموایزیشن و بهینه‌سازی" class="active"> <span class="num">1.</span> <span class="title">جلسه ۱: برنامه‌نویسی پویا، مموایزیشن و بهینه‌سازی</span> </a> </li> <li> <a href="#" data-vid="Pij6J0HsYFA" data-title="جلسه ۲: آشنایی با مبانی پایتون" class=""> <span class="num">2.</span> <span class="title">جلسه ۲: آشنایی با مبانی پایتون</span> </a> </li> <li> <a href="#" data-vid="X6ilT3uUOBo" data-title="جلسه ۳: تکرار پیشرفته و سبک برنامه‌نویسی" class=""> <span class="num">3.</span> <span class="title">جلسه ۳: تکرار پیشرفته و سبک برنامه‌نویسی</span> </a> </li> <li> <a href="#" data-vid="SXR9CDof7qw" data-title="جلسه ۴: تجزیه مسئله، انتزاع و بازگشت" class=""> <span class="num">4.</span> <span class="title">جلسه ۴: تجزیه مسئله، انتزاع و بازگشت</span> </a> </li> <li> <a href="#" data-vid="Pfo7r6bjSqI" data-title="جلسه ۵: اعداد در پایتون، دقت و تقریب‌ها" class=""> <span class="num">5.</span> <span class="title">جلسه ۵: اعداد در پایتون، دقت و تقریب‌ها</span> </a> </li> <li> <a href="#" data-vid="hVHqs38fPe8" data-title="جلسه ۶: روش دو نیم کردن، نیوتن-رافسون و لیست‌ها" class=""> <span class="num">6.</span> <span class="title">جلسه ۶: روش دو نیم کردن، نیوتن-رافسون و لیست‌ها</span> </a> </li> <li> <a href="#" data-vid="tuRYbBvOMRo" data-title="جلسه ۷: نام مستعار لیست‌ها، دیکشنری‌ها و مقدمه‌ای بر کارایی" class=""> <span class="num">7.</span> <span class="title">جلسه ۷: نام مستعار لیست‌ها، دیکشنری‌ها و مقدمه‌ای بر کارایی</span> </a> </li> <li> <a href="#" data-vid="ewd7Lf2dr5Q" data-title="جلسه ۸: پیچیدگی محاسباتی و مرتبه‌های رشد" class=""> <span class="num">8.</span> <span class="title">جلسه ۸: پیچیدگی محاسباتی و مرتبه‌های رشد</span> </a> </li> <li> <a href="#" data-vid="UNHQ7CRsEtU" data-title="جلسه ۹: جستجوی دودویی، مرتب‌سازی و پیچیدگی" class=""> <span class="num">9.</span> <span class="title">جلسه ۹: جستجوی دودویی، مرتب‌سازی و پیچیدگی</span> </a> </li> <li> <a href="#" data-vid="kDhR4Zm53zc" data-title="جلسه ۱۰: تقسیم و غلبه، مرتب‌سازی ادغامی، هشینگ و استثناها" class=""> <span class="num">10.</span> <span class="title">جلسه ۱۰: تقسیم و غلبه، مرتب‌سازی ادغامی، هشینگ و استثناها</span> </a> </li> <li> <a href="#" data-vid="DkPsD58nUIE" data-title="جلسه ۱۱: اعتبارسنجی، دیباگ کردن و روش علمی" class=""> <span class="num">11.</span> <span class="title">جلسه ۱۱: اعتبارسنجی، دیباگ کردن و روش علمی</span> </a> </li> <li> <a href="#" data-vid="udnyuHzJsjM" data-title="جلسه ۱۲: استراتژی‌های دیباگ و مقدمه‌ای بر بهینه‌سازی" class=""> <span class="num">12.</span> <span class="title">جلسه ۱۲: استراتژی‌های دیباگ و مقدمه‌ای بر بهینه‌سازی</span> </a> </li> <li> <a href="#" data-vid="ZKBUu_ahSR4" data-title="جلسه ۱۳: برنامه‌نویسی پویا" class=""> <span class="num">13.</span> <span class="title">جلسه ۱۳: برنامه‌نویسی پویا</span> </a> </li> <li> <a href="#" data-vid="le8tpXQyYcM" data-title="جلسه ۱۴: زمان شبه‌چندجمله‌ای و کاهش مسئله" class=""> <span class="num">14.</span> <span class="title">جلسه ۱۴: زمان شبه‌چندجمله‌ای و کاهش مسئله</span> </a> </li> <li> <a href="#" data-vid="y81AhLQN-NI" data-title="جلسه ۱۵: برنامه‌نویسی شیءگرا، انواع داده انتزاعی، کپسوله‌سازی و سربارگذاری عملگرها" class=""> <span class="num">15.</span> <span class="title">جلسه ۱۵: برنامه‌نویسی شیءگرا، انواع داده انتزاعی، کپسوله‌سازی و سربارگذاری عملگرها</span> </a> </li> <li> <a href="#" data-vid="Q8SoG1OIveU" data-title="جلسه ۱۶: سلسله‌مراتب کلاس‌ها و وراثت، مجموعه‌ها و تکرارگرها" class=""> <span class="num">16.</span> <span class="title">جلسه ۱۶: سلسله‌مراتب کلاس‌ها و وراثت، مجموعه‌ها و تکرارگرها</span> </a> </li> <li> <a href="#" data-vid="ZbIpjf0QEPI" data-title="جلسه ۱۷: حل مسئله محاسباتی و قدم زدن‌های تصادفی" class=""> <span class="num">17.</span> <span class="title">جلسه ۱۷: حل مسئله محاسباتی و قدم زدن‌های تصادفی</span> </a> </li> <li> <a href="#" data-vid="QJ_MPc0TobI" data-title="جلسه ۱۸: ساختار شبیه‌سازی، دیباگ کردن و Pylab" class=""> <span class="num">18.</span> <span class="title">جلسه ۱۸: ساختار شبیه‌سازی، دیباگ کردن و Pylab</span> </a> </li> <li> <a href="#" data-vid="IZaAUwW7OsU" data-title="جلسه ۱۹: بازآفرینی کد، قدم زدن‌های جهت‌دار و هدف شبیه‌سازی" class=""> <span class="num">19.</span> <span class="title">جلسه ۱۹: بازآفرینی کد، قدم زدن‌های جهت‌دار و هدف شبیه‌سازی</span> </a> </li> <li> <a href="#" data-vid="ENrAsRoR97I" data-title="جلسه ۲۰: دسته‌بندی شبیه‌سازی‌ها و روش‌های مونت کارلو" class=""> <span class="num">20.</span> <span class="title">جلسه ۲۰: دسته‌بندی شبیه‌سازی‌ها و روش‌های مونت کارلو</span> </a> </li> <li> <a href="#" data-vid="SuOIpJnn888" data-title="جلسه ۲۱: شبیه‌سازی‌های مونت کارلو، رگرسیون خطی و بیش‌برازش" class=""> <span class="num">21.</span> <span class="title">جلسه ۲۱: شبیه‌سازی‌های مونت کارلو، رگرسیون خطی و بیش‌برازش</span> </a> </li> <li> <a href="#" data-vid="WGDbIKtjmSs" data-title="جلسه ۲۲: توزیع‌ها، احتمال و تله‌های آماری" class=""> <span class="num">22.</span> <span class="title">جلسه ۲۲: توزیع‌ها، احتمال و تله‌های آماری</span> </a> </li> <li> <a href="#" data-vid="raTzkzML31w" data-title="جلسه ۲۳: تله‌های آماری، شبیه‌سازی بازار سهام و طراحی شیءگرا" class=""> <span class="num">23.</span> <span class="title">جلسه ۲۳: تله‌های آماری، شبیه‌سازی بازار سهام و طراحی شیءگرا</span> </a> </li> <li> <a href="#" data-vid="2q--tAPkVXI" data-title="جلسه ۲۴: جوهره اصلی علوم کامپیوتر و مرور دوره" class=""> <span class="num">24.</span> <span class="title">جلسه ۲۴: جوهره اصلی علوم کامپیوتر و مرور دوره</span> </a> </li> </ol> </div> <script>
+  (function () {
+    var list = document.querySelector('.series-list[data-target="series-player"]');
+    if (!list) return;
+    var player = document.getElementById('series-player');
+    list.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-vid]');
+      if (!a) return;
+      e.preventDefault();
+      player.src = 'https://www.youtube.com/embed/' + a.dataset.vid + '?rel=0&autoplay=1';
+      player.title = a.dataset.title;
+      list.querySelectorAll('a').forEach(function (el) { el.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  })();
+  </script> <hr> <ul id="markdown-toc"> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D9%BE%D9%88%DB%8C%D8%A7-dynamic-programming-%D9%85%D9%85%D9%88%D8%A7%DB%8C%D8%B2%DB%8C%D8%B4%D9%86-memoization-%D9%88-%D8%A8%D9%87%DB%8C%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C" id="markdown-toc-جلسه-۱-برنامهنویسی-پویا-dynamic-programming-مموایزیشن-memoization-و-بهینهسازی">جلسه ۱: برنامه‌نویسی پویا (Dynamic Programming)، مموایزیشن (Memoization) و بهینه‌سازی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2-%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A8%D8%A7%D9%86%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86" id="markdown-toc-جلسه-۲-آشنایی-با-مبانی-پایتون">جلسه ۲: آشنایی با مبانی پایتون</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B3-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-%D9%88-%D8%B3%D8%A8%DA%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%D9%86%D9%88%DB%8C%D8%B3%DB%8C" id="markdown-toc-جلسه-۳-تکرار-پیشرفته-و-سبک-برنامهنویسی">جلسه ۳: تکرار پیشرفته و سبک برنامه‌نویسی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B4-%D8%AA%D8%AC%D8%B2%DB%8C%D9%87-%D9%85%D8%B3%D8%A6%D9%84%D9%87-decomposition-%D8%A7%D9%86%D8%AA%D8%B2%D8%A7%D8%B9-abstraction-%D9%88-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-recursion" id="markdown-toc-جلسه-۴-تجزیه-مسئله-decomposition-انتزاع-abstraction-و-بازگشت-recursion">جلسه ۴: تجزیه مسئله (Decomposition)، انتزاع (Abstraction) و بازگشت (Recursion)</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B5-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D8%AF%D9%82%D8%AA-%D9%88-%D8%AA%D9%82%D8%B1%DB%8C%D8%A8%D9%87%D8%A7" id="markdown-toc-جلسه-۵-اعداد-در-پایتون-دقت-و-تقریبها">جلسه ۵: اعداد در پایتون، دقت و تقریب‌ها</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B6-%D8%B1%D9%88%D8%B4-%D8%AF%D9%88-%D9%86%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D9%86%DB%8C%D9%88%D8%AA%D9%86-%D8%B1%D8%A7%D9%81%D8%B3%D9%88%D9%86-%D9%88-%D9%84%DB%8C%D8%B3%D8%AA%D9%87%D8%A7" id="markdown-toc-جلسه-۶-روش-دو-نیم-کردن-نیوتن-رافسون-و-لیستها">جلسه ۶: روش دو نیم کردن، نیوتن-رافسون و لیست‌ها</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B7-%D9%86%D8%A7%D9%85-%D9%85%D8%B3%D8%AA%D8%B9%D8%A7%D8%B1-%D9%84%DB%8C%D8%B3%D8%AA%D9%87%D8%A7-aliasing-%D8%AF%DB%8C%DA%A9%D8%B4%D9%86%D8%B1%DB%8C%D9%87%D8%A7-%D9%88-%D9%85%D9%82%D8%AF%D9%85%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1-%DA%A9%D8%A7%D8%B1%D8%A7%DB%8C%DB%8C" id="markdown-toc-جلسه-۷-نام-مستعار-لیستها-aliasing-دیکشنریها-و-مقدمهای-بر-کارایی">جلسه ۷: نام مستعار لیست‌ها (Aliasing)، دیکشنری‌ها و مقدمه‌ای بر کارایی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B8-%D9%BE%DB%8C%DA%86%DB%8C%D8%AF%DA%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%D9%85%D8%B1%D8%AA%D8%A8%D9%87%D9%87%D8%A7%DB%8C-%D8%B1%D8%B4%D8%AF" id="markdown-toc-جلسه-۸-پیچیدگی-محاسباتی-و-مرتبههای-رشد">جلسه ۸: پیچیدگی محاسباتی و مرتبه‌های رشد</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B9-%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%AF%D9%88%D8%AF%D9%88%DB%8C%DB%8C-%D9%85%D8%B1%D8%AA%D8%A8%D8%B3%D8%A7%D8%B2%DB%8C-%D9%88-%D9%BE%DB%8C%DA%86%DB%8C%D8%AF%DA%AF%DB%8C" id="markdown-toc-جلسه-۹-جستجوی-دودویی-مرتبسازی-و-پیچیدگی">جلسه ۹: جستجوی دودویی، مرتب‌سازی و پیچیدگی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B0-%D8%AA%D9%82%D8%B3%DB%8C%D9%85-%D9%88-%D8%BA%D9%84%D8%A8%D9%87-%D9%85%D8%B1%D8%AA%D8%A8%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85%DB%8C-%D9%87%D8%B4%DB%8C%D9%86%DA%AF-%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D9%87%D8%A7" id="markdown-toc-جلسه-۱۰-تقسیم-و-غلبه-مرتبسازی-ادغامی-هشینگ-و-استثناها">جلسه ۱۰: تقسیم و غلبه، مرتب‌سازی ادغامی، هشینگ و استثناها</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B1-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%B3%D9%86%D8%AC%DB%8C-validation-%D8%AF%DB%8C%D8%A8%D8%A7%DA%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D9%88-%D8%B1%D9%88%D8%B4-%D8%B9%D9%84%D9%85%DB%8C" id="markdown-toc-جلسه-۱۱-اعتبارسنجی-validation-دیباگ-کردن-و-روش-علمی">جلسه ۱۱: اعتبارسنجی (Validation)، دیباگ کردن و روش علمی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B2-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D8%A8%D8%A7%DA%AF-%D9%88-%D9%85%D9%82%D8%AF%D9%85%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1-%D8%A8%D9%87%DB%8C%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C" id="markdown-toc-جلسه-۱۲-استراتژیهای-دیباگ-و-مقدمهای-بر-بهینهسازی">جلسه ۱۲: استراتژی‌های دیباگ و مقدمه‌ای بر بهینه‌سازی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B3-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D9%BE%D9%88%DB%8C%D8%A7" id="markdown-toc-جلسه-۱۳-برنامهنویسی-پویا">جلسه ۱۳: برنامه‌نویسی پویا</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B4-%D8%B2%D9%85%D8%A7%D9%86-%D8%B4%D8%A8%D9%87%DA%86%D9%86%D8%AF%D8%AC%D9%85%D9%84%D9%87%D8%A7%DB%8C-pseudo-polynomial-time-%D9%88-%DA%A9%D8%A7%D9%87%D8%B4-%D9%85%D8%B3%D8%A6%D9%84%D9%87" id="markdown-toc-جلسه-۱۴-زمان-شبهچندجملهای-pseudo-polynomial-time-و-کاهش-مسئله">جلسه ۱۴: زمان شبه‌چندجمله‌ای (Pseudo-Polynomial Time) و کاهش مسئله</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B5-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%B4%DB%8C%D8%A1%DA%AF%D8%B1%D8%A7-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%AF%D8%A7%D8%AF%D9%87-%D8%A7%D9%86%D8%AA%D8%B2%D8%A7%D8%B9%DB%8C-%DA%A9%D9%BE%D8%B3%D9%88%D9%84%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D9%88-%D8%B3%D8%B1%D8%A8%D8%A7%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D9%85%D9%84%DA%AF%D8%B1%D9%87%D8%A7" id="markdown-toc-جلسه-۱۵-برنامهنویسی-شیءگرا-انواع-داده-انتزاعی-کپسولهسازی-و-سربارگذاری-عملگرها">جلسه ۱۵: برنامه‌نویسی شیءگرا، انواع داده انتزاعی، کپسوله‌سازی و سربارگذاری عملگرها</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B6-%D8%B3%D9%84%D8%B3%D9%84%D9%87%D9%85%D8%B1%D8%A7%D8%AA%D8%A8-%DA%A9%D9%84%D8%A7%D8%B3%D9%87%D8%A7-%D9%88-%D9%88%D8%B1%D8%A7%D8%AB%D8%AA-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87%D9%87%D8%A7-%D9%88-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1%DA%AF%D8%B1%D9%87%D8%A7-iterators" id="markdown-toc-جلسه-۱۶-سلسلهمراتب-کلاسها-و-وراثت-مجموعهها-و-تکرارگرها-iterators">جلسه ۱۶: سلسله‌مراتب کلاس‌ها و وراثت، مجموعه‌ها و تکرارگرها (Iterators)</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B7-%D8%AD%D9%84-%D9%85%D8%B3%D8%A6%D9%84%D9%87-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%D9%82%D8%AF%D9%85-%D8%B2%D8%AF%D9%86%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D8%A7%D8%AF%D9%81%DB%8C-random-walks" id="markdown-toc-جلسه-۱۷-حل-مسئله-محاسباتی-و-قدم-زدنهای-تصادفی-random-walks">جلسه ۱۷: حل مسئله محاسباتی و قدم زدن‌های تصادفی (Random Walks)</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B8-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D8%B4%D8%A8%DB%8C%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AF%DB%8C%D8%A8%D8%A7%DA%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D9%88-pylab" id="markdown-toc-جلسه-۱۸-ساختار-شبیهسازی-دیباگ-کردن-و-pylab">جلسه ۱۸: ساختار شبیه‌سازی، دیباگ کردن و Pylab</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B1%DB%B9-%D8%A8%D8%A7%D8%B2%D8%A2%D9%81%D8%B1%DB%8C%D9%86%DB%8C-%DA%A9%D8%AF-refactoring-%D9%82%D8%AF%D9%85-%D8%B2%D8%AF%D9%86%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%AA%D8%AF%D8%A7%D8%B1-%D9%88-%D9%87%D8%AF%D9%81-%D8%B4%D8%A8%DB%8C%D9%87%D8%B3%D8%A7%D8%B2%DB%8C" id="markdown-toc-جلسه-۱۹-بازآفرینی-کد-refactoring-قدم-زدنهای-جهتدار-و-هدف-شبیهسازی">جلسه ۱۹: بازآفرینی کد (Refactoring)، قدم زدن‌های جهت‌دار و هدف شبیه‌سازی</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2%DB%B0-%D8%AF%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%D8%B4%D8%A8%DB%8C%D9%87%D8%B3%D8%A7%D8%B2%DB%8C%D9%87%D8%A7-%D9%88-%D8%B1%D9%88%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA-%DA%A9%D8%A7%D8%B1%D9%84%D9%88-monte-carlo" id="markdown-toc-جلسه-۲۰-دستهبندی-شبیهسازیها-و-روشهای-مونت-کارلو-monte-carlo">جلسه ۲۰: دسته‌بندی شبیه‌سازی‌ها و روش‌های مونت کارلو (Monte Carlo)</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2%DB%B1-%D8%B4%D8%A8%DB%8C%D9%87%D8%B3%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA-%DA%A9%D8%A7%D8%B1%D9%84%D9%88-%D8%B1%DA%AF%D8%B1%D8%B3%DB%8C%D9%88%D9%86-%D8%AE%D8%B7%DB%8C-%D9%88-%D8%A8%DB%8C%D8%B4%D8%A8%D8%B1%D8%A7%D8%B2%D8%B4-over-fitting" id="markdown-toc-جلسه-۲۱-شبیهسازیهای-مونت-کارلو-رگرسیون-خطی-و-بیشبرازش-over-fitting">جلسه ۲۱: شبیه‌سازی‌های مونت کارلو، رگرسیون خطی و بیش‌برازش (Over-Fitting)</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2%DB%B2-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9%D9%87%D8%A7-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D9%88-%D8%AA%D9%84%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%B1%DB%8C" id="markdown-toc-جلسه-۲۲-توزیعها-احتمال-و-تلههای-آماری">جلسه ۲۲: توزیع‌ها، احتمال و تله‌های آماری</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2%DB%B3-%D8%AA%D9%84%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%B1%DB%8C-%D8%B4%D8%A8%DB%8C%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D9%87%D8%A7%D9%85-%D9%88-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%B4%DB%8C%D8%A1%DA%AF%D8%B1%D8%A7" id="markdown-toc-جلسه-۲۳-تلههای-آماری-شبیهسازی-بازار-سهام-و-طراحی-شیءگرا">جلسه ۲۳: تله‌های آماری، شبیه‌سازی بازار سهام و طراحی شیءگرا</a></li> <li><a href="#%D8%AC%D9%84%D8%B3%D9%87-%DB%B2%DB%B4-%D8%AC%D9%88%D9%87%D8%B1%D9%87-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%D9%84%D9%88%D9%85-%DA%A9%D8%A7%D9%85%D9%BE%DB%8C%D9%88%D8%AA%D8%B1-%D9%88-%D9%85%D8%B1%D9%88%D8%B1-%D8%AF%D9%88%D8%B1%D9%87" id="markdown-toc-جلسه-۲۴-جوهره-اصلی-علوم-کامپیوتر-و-مرور-دوره">جلسه ۲۴: جوهره اصلی علوم کامپیوتر و مرور دوره</a></li> </ul> <hr> <h3 id="جلسه-۱-برنامهنویسی-پویا-dynamic-programming-مموایزیشن-memoization-و-بهینهسازی">جلسه ۱: برنامه‌نویسی پویا (Dynamic Programming)، مموایزیشن (Memoization) و بهینه‌سازی</h3> <ul> <li> <strong>زیرمسئله‌های هم‌پوشان و بازگشت ساده:</strong> نشان می‌دهد که چطور توابع بازگشتی معمولی (مثل محاسبه اعداد فیبوناچی) مقادیر یکسان را در شاخه‌های مختلف دوباره محاسبه می‌کنند و باعث می‌شوند زمان اجرا به صورت نمایی (Exponential) رشد کند.</li> <li> <strong>مموایزیشن (ذخیره‌سازی نتایج):</strong> ذخیره کردن نتایج محاسبه‌شده قبلی (مثلاً در یک دیکشنری) را معرفی می‌کند تا الگوریتم‌های با زمان اجرای نمایی را به الگوریتم‌های خطی تبدیل کند.</li> <li> <strong>شروط برنامه‌نویسی پویا:</strong> تأکید می‌کند که برای استفاده مؤثر از این تکنیک، یک مسئله باید دو ویژگی <em>زیرمسئله‌های هم‌پوشان</em> و <em>زیرساختار بهینه</em> را داشته باشد.</li> <li> <strong>مسئله کوله‌پشتی ۰-۱ (0-1 Knapsack):</strong> به حداکثر رساندن ارزش در عین رعایت محدودیت وزن را با استفاده از درخت تصمیم دودویی بررسی می‌کند و نشان می‌دهد که چطور مموایزیشن، میلیون‌ها فراخوانی جستجوی فراگیر (Brute-force) را به کسر کوچکی از آن کاهش می‌دهد.</li> </ul> <hr> <h3 id="جلسه-۲-آشنایی-با-مبانی-پایتون">جلسه ۲: آشنایی با مبانی پایتون</h3> <ul> <li> <strong>اهداف اصلی محاسبات:</strong> بر استفاده از برنامه‌ها، داده‌های اولیه و دستورالعمل‌ها برای استنتاج اطلاعات جدید تمرکز دارد.</li> <li> <strong>انواع داده، عبارت‌ها و عملگرها:</strong> انواع داده اولیه (اعداد، رشته‌ها، بولین‌ها)، تبدیل نوع، سربارگذاری عملگرها (Operator Overloading) و قوانین اولویت عملگرها را پوشش می‌دهد.</li> <li> <strong>متغیرها و حافظه:</strong> توضیح می‌دهد که متغیرها با استفاده از تایپ پویا (Dynamic Typing)، به جای اینکه مثل جعبه‌های ذخیره‌سازی باشند، مثل اشاره‌گر یا لینک به مقادیر داخل حافظه عمل می‌کنند.</li> <li> <strong>کنترل جریان برنامه:</strong> انشعاب و شرط‌ها (<code class="language-plaintext highlighter-rouge">if</code>، <code class="language-plaintext highlighter-rouge">elif</code>، <code class="language-plaintext highlighter-rouge">else</code>) را در کنار تکرار (حلقه‌های <code class="language-plaintext highlighter-rouge">while</code>) برای تغییر مسیر اجرای برنامه بررسی می‌کند.</li> </ul> <hr> <h3 id="جلسه-۳-تکرار-پیشرفته-و-سبک-برنامهنویسی">جلسه ۳: تکرار پیشرفته و سبک برنامه‌نویسی</h3> <ul> <li> <strong>بهداشت برنامه‌نویسی:</strong> بر سبک کدنویسی خوب، از جمله کامنت‌گذاری، نام‌گذاری توصیفی متغیرها، انضباط نوع داده و برنامه‌نویسی تدافعی تأکید دارد.</li> <li> <strong>ساختارهای تکراری و فلوچارت‌ها:</strong> سازوکار حلقه‌ها، شبیه‌سازی دستی کد و فلوچارت‌های بصری را برای جلوگیری از افتادن در حلقه‌های بی‌نهایت بررسی می‌کند.</li> <li> <strong>مجموعه‌ها و حلقه‌ها:</strong> شمارش کامل (Exhaustive Enumeration)، حلقه‌های <code class="language-plaintext highlighter-rouge">for</code>، رشته‌ها و تاپل‌های تغییرناپذیر (Immutable Tuples) را معرفی می‌کند.</li> <li> <strong>کامل بودن تورینگ (Turing Completeness):</strong> به این نتیجه می‌رسد که عناصر پایه‌ای برنامه‌نویسی که تا اینجا پوشش داده شدند، برای محاسبه هر چیزی که بتوان به صورت الگوریتمی توصیفش کرد، کافی هستند.</li> </ul> <hr> <h3 id="جلسه-۴-تجزیه-مسئله-decomposition-انتزاع-abstraction-و-بازگشت-recursion">جلسه ۴: تجزیه مسئله (Decomposition)، انتزاع (Abstraction) و بازگشت (Recursion)</h3> <ul> <li> <strong>تجزیه و انتزاع:</strong> توضیح می‌دهد که چطور شکستن کد به ماژول‌های قابل مدیریت و پنهان کردن جزئیات داخلی («جعبه‌سیاه کردن») به برنامه‌نویس‌ها اجازه می‌دهد از پسِ کدبیس‌های بزرگ بربیایند.</li> <li> <strong>توابع:</strong> قواعد نوشتن تابع در پایتون، کلمه کلیدی <code class="language-plaintext highlighter-rouge">return</code>، داک‌استرینگ‌ها (Docstrings) و تفاوت بین محدوده متغیرهای محلی (Local) و سراسری (Global) را پوشش می‌دهد.</li> <li> <strong>حل مسئله و جستجوی فراگیر:</strong> نشان می‌دهد که توابع چطور عملیات شمارش را مدیریت می‌کنند و داده‌های چندمتغیره را از طریق تاپل‌ها برمی‌گردانند.</li> <li> <strong>بازگشت:</strong> توابع خودارجاع را بررسی می‌کند و مسائل را با استفاده از یک <strong>حالت پایه (Base Case)</strong> شفاف و یک <strong>گام بازگشتی (Recursive Step)</strong> می‌شکند (که با بررسی پالیندروم‌ها و دنباله فیبوناچی توضیح داده می‌شود).</li> </ul> <hr> <h3 id="جلسه-۵-اعداد-در-پایتون-دقت-و-تقریبها">جلسه ۵: اعداد در پایتون، دقت و تقریب‌ها</h3> <ul> <li> <strong>اعداد صحیح و اعشاری:</strong> پایتون از اعداد صحیح با دقت دلخواه (<code class="language-plaintext highlighter-rouge">int</code>) پشتیبانی می‌کند که در صورت نیاز بزرگ می‌شوند، در حالی که اعداد اعشاری (<code class="language-plaintext highlighter-rouge">float</code>) از نمادگذاری علمی دودویی ۶۴ بیتی (IEEE 754) استفاده می‌کنند که دقت آن‌ها به حدود ۱۷ رقم اعشار محدود است.</li> <li> <strong>نمایش نادقیق:</strong> بسیاری از کسرها (مثل \(1/10\)) در مبنای دو نمایش متناهی ندارند که باعث ایجاد خطاهای گرد کردن کوچکی می‌شود که در محاسبات تکراری روی هم جمع می‌شوند.</li> <li> <strong>مقایسه‌ها و تقریب‌ها:</strong> استفاده از <code class="language-plaintext highlighter-rouge">==</code> برای اعداد اعشاری به دلیل تقریب‌های گرد کردن ریسکی است. به جای آن باید از یک آستانه اختلاف مطلق (\(\epsilon\)) استفاده کرد.</li> <li> <strong>روش‌ها:</strong> کامپیوترها برای حل مسائل اعداد حقیقی از <strong>تقریب متوالی</strong> و <strong>روش دو نیم کردن (Bisection)</strong>، در کنار تکنیک‌های برنامه‌نویسی تدافعی مثل دستورات <code class="language-plaintext highlighter-rouge">assert</code> برای اعتبارسنجی ورودی‌ها استفاده می‌کنند.</li> </ul> <hr> <h3 id="جلسه-۶-روش-دو-نیم-کردن-نیوتن-رافسون-و-لیستها">جلسه ۶: روش دو نیم کردن، نیوتن-رافسون و لیست‌ها</h3> <ul> <li> <strong>دو نیم کردن و تست رگرسیون:</strong> روش دو نیم کردن بازه‌های جواب را به صورت متوالی کوچک‌تر می‌کند. تست رگرسیون (Regression Testing) شامل نگهداری توابع تست قابل استفاده مجدد برای بررسی کد در برابر موارد شناخته‌شده پس از اعمال تغییرات است.</li> <li> <strong>روش نیوتن-رافسون:</strong> یک رویکرد جایگزین برای پیدا کردن ریشه معادله با استفاده از خطوط مماس و نقاط برخورد با محور x که خیلی سریع‌تر از روش دو نیم کردن همگرا می‌شود، هرچند برنامه‌نویس‌ها باید همچنان مراقب محدودیت‌های اعداد اعشاری باشند.</li> <li> <strong>لیست‌های پایتون:</strong> لیست‌ها <strong>تغییرپذیر (Mutable)</strong> (قابل ویرایش درجا) و ناهمگن هستند. متدهایی مثل <code class="language-plaintext highlighter-rouge">append()</code> کل اشیاء را اضافه می‌کنند (و لیست‌هایی از لیست‌ها می‌سازند)، الحاق (<code class="language-plaintext highlighter-rouge">+</code>) لیست‌ها را در یک سطح ادغام می‌کند و <code class="language-plaintext highlighter-rouge">remove()</code> اولین رخداد یک مقدار را حذف می‌کند.</li> </ul> <hr> <h3 id="جلسه-۷-نام-مستعار-لیستها-aliasing-دیکشنریها-و-مقدمهای-بر-کارایی">جلسه ۷: نام مستعار لیست‌ها (Aliasing)، دیکشنری‌ها و مقدمه‌ای بر کارایی</h3> <ul> <li> <strong>تغییر درجا و نام مستعار:</strong> تغییر دادن لیست‌ها در همان جای خودشان، شیء موجود را تغییر می‌دهد. <strong>Aliasing</strong> زمانی اتفاق می‌افتد که دو متغیر به یک شیء واحد در حافظه اشاره کنند؛ یعنی تغییر دادن یکی، روی دیگری هم اثر می‌گذارد.</li> <li> <strong>دیکشنری‌ها:</strong> مجموعه‌های تغییرپذیر و بدون ترتیب از جفت‌های کلید-مقدار که از <strong>هشینگ (Hashing)</strong> برای رسیدن به <strong>بازیابی آنی در زمان ثابت</strong> استفاده می‌کنند.</li> <li> <strong>ساختار کد و پیچیدگی:</strong> نوشتن شبه‌کد و استفاده از توابع کمکی، ماژولار بودن و جداسازی وظایف را تقویت می‌کند. کارایی زمانی به صورت تحلیلی و با شمردن <strong>گام‌های پایه به عنوان تابعی از اندازه ورودی</strong> ارزیابی می‌شود و برای تعیین کران‌های بالای مطمئن، روی <strong>تحلیل بدترین حالت (Worst-case)</strong> تمرکز دارد.</li> </ul> <hr> <h3 id="جلسه-۸-پیچیدگی-محاسباتی-و-مرتبههای-رشد">جلسه ۸: پیچیدگی محاسباتی و مرتبه‌های رشد</h3> <ul> <li> <strong>نمادگذاری مجانبی (Big Oh):</strong> روی نرخ رشد با افزایش اندازه ورودی تمرکز دارد و ثابت‌های جمعی و ضربی را بی‌اهمیت در نظر می‌گیرد. Big Oh حد بالای رشد یک الگوریتم را توصیف می‌کند.</li> <li><strong>کلاس‌های پیچیدگی:</strong></li> <li>خطی (\(O(n)\)): اندازه مسئله در هر گام به مقدار ثابتی کاهش پیدا می‌کند (مثل توان‌رسانی تکراری، جستجوی ترتیبی).</li> <li>لگاریتمی (\(O(\log n)\)): اندازه مسئله در هر گام نصف می‌شود (مثل جستجوی دودویی).</li> <li>درجه دوم (\(O(n^2)\)): معمولاً شامل حلقه‌های تودرتو است.</li> <li> <p>نمایی (\(O(2^n)\)): به چندین زیرمسئله تقسیم می‌شود و به شکلی فاجعه‌بار سریع رشد می‌کند (مثل برج هانوی).</p> </li> <li> <strong>ساختمان داده‌ها:</strong> دسترسی به عنصر \(i\)-ام یک لیست تحت مدل دسترسی تصادفی، زمان ثابت (\(O(1)\)) می‌برد؛ برخلاف لیست‌های پیوندی که نیاز به پیمایش ترتیبی (\(O(n)\)) دارند.</li> </ul> <hr> <h3 id="جلسه-۹-جستجوی-دودویی-مرتبسازی-و-پیچیدگی">جلسه ۹: جستجوی دودویی، مرتب‌سازی و پیچیدگی</h3> <ul> <li> <strong>جستجوی دودویی (Binary Search):</strong> روی لیست‌های مرتب‌شده کار می‌کند و با نصف کردن مداوم فضای جستجوی باقی‌مانده، به پیچیدگی زمانی لگاریتمی (\(\mathcal{O}(\log n)\)) می‌رسد. این روش به دسترسی حافظه با زمان ثابت نیاز دارد؛ به همین دلیل برای آرایه‌ها بهینه است اما برای لیست‌های پیوندی ناکارآمد است.</li> <li> <strong>موازنه بین جستجو و مرتب‌سازی:</strong> در حالی که یک جستجوی تکی از طریق جستجوی خطی (\(\mathcal{O}(n)\)) سریع‌تر از مرتب‌سازی اولیه است، انجام چندین جستجو (\(k\)) روی لیست‌های بزرگ باعث می‌شود مرتب‌سازی در ابتدا (\(\mathcal{O}(n \log n)\)) و سپس استفاده از جستجوی دودویی، بسیار بهینه‌تر باشد.</li> <li> <strong>الگوریتم‌های مرتب‌سازی پایه:</strong> <strong>مرتب‌سازی انتخابی (Selection Sort)</strong> (پیدا کردن کوچک‌ترین عنصر و جابه‌جایی آن در جای درست) و <strong>مرتب‌سازی حبابی (Bubble Sort)</strong> (بالا آوردن بزرگ‌ترین عنصر به انتها از طریق مقایسه‌های مجاور) پوشش داده شدند که هر دو در زمان درجه دوم (\(\mathcal{O}(n^2)\)) اجرا می‌شوند.</li> <li> <strong>تقسیم و غلبه (Divide and Conquer):</strong> به عنوان استراتژی شکستن مسائل به زیرمسئله‌های کوچک‌تر معرفی شد و زمینه را برای الگوریتم‌های مرتب‌سازی سریع‌تر مثل مرتب‌سازی ادغامی (Merge Sort) آماده کرد.</li> </ul> <hr> <h3 id="جلسه-۱۰-تقسیم-و-غلبه-مرتبسازی-ادغامی-هشینگ-و-استثناها">جلسه ۱۰: تقسیم و غلبه، مرتب‌سازی ادغامی، هشینگ و استثناها</h3> <ul> <li> <strong>الگوی تقسیم و غلبه:</strong> از یک فرآیند سه‌مرحله‌ای پیروی می‌کند: <strong>تقسیم</strong> به زیرمسئله‌ها، <strong>غلبه</strong> بر آن‌ها به صورت بازگشتی تا رسیدن به حالت پایه، و <strong>ترکیب</strong> راه‌حل‌ها.</li> <li> <strong>مرتب‌سازی ادغامی (Merge Sort):</strong> یک لیست نامرتب را به صورت بازگشتی تا رسیدن به عناصر تکی می‌شکند و آن‌ها را به ترتیب مرتب‌شده در زمان \(\mathcal{O}(n \log n)\) دوباره با هم ادغام می‌کند.</li> <li> <strong>هشینگ (Hashing):</strong> داده‌ها را با استفاده از یک تابع هش به اعداد صحیح نگاشت می‌کند تا به جستجوهایی با زمان ثابت (\(\mathcal{O}(1)\)) برسد و در واقع فضا را با زمان معامله می‌کند.</li> <li> <strong>استثناها و Assertها در پایتون:</strong> تفاوت بین استثناهای مدیریت‌شده/نشده (با استفاده از بلوک‌های <code class="language-plaintext highlighter-rouge">try</code>/<code class="language-plaintext highlighter-rouge">except</code> و انتشار خطا) و دستورات <code class="language-plaintext highlighter-rouge">assert</code> مخصوص دیباگ که برای بررسی پیش‌شرط‌ها و پس‌شرط‌ها استفاده می‌شوند، بررسی شد.</li> </ul> <hr> <h3 id="جلسه-۱۱-اعتبارسنجی-validation-دیباگ-کردن-و-روش-علمی">جلسه ۱۱: اعتبارسنجی (Validation)، دیباگ کردن و روش علمی</h3> <ul> <li> <strong>اعتبارسنجی در برابر دیباگ کردن:</strong> اعتبارسنجی فرآیند مداوم تست و استدلال برای ایجاد اطمینان از درستی برنامه است، در حالی که دیباگ کردن مشخص می‌کند <em>چرا</em> یک برنامه خراب، رفتار نادرستی دارد.</li> <li> <strong>انواع تست:</strong> به <strong>تست واحد (Unit Testing)</strong> (تست توابع به صورت جداگانه) و <strong>تست یکپارچه‌سازی (Integration Testing)</strong> (تست کل سیستم) تقسیم می‌شود.</li> <li> <strong>فلسفه دیباگ کردن:</strong> تأکید شد که باگ‌ها خطاهای خود برنامه‌نویس هستند (نه موجودات مرموز!) و بهترین ابزارها برای پیدا کردنشان، خواندن دقیق کد و استفاده از دستورات <code class="language-plaintext highlighter-rouge">print</code> است.</li> <li> <strong>دیباگ سیستماتیک:</strong> یک رویکرد مبتنی بر روش علمی ترسیم شد؛ مطالعه داده‌ها، فرضیه سازی، طراحی آزمایش‌های تکرارپذیر و استفاده از استراتژی جستجوی دودویی (دو نیم کردن) برای ایزوله کردن خطاها.</li> </ul> <hr> <h3 id="جلسه-۱۲-استراتژیهای-دیباگ-و-مقدمهای-بر-بهینهسازی">جلسه ۱۲: استراتژی‌های دیباگ و مقدمه‌ای بر بهینه‌سازی</h3> <ul> <li> <strong>بهترین روش‌های دیباگ:</strong> بر بررسی اشتباهات رایج (ترتیب آرگومان‌ها، غلط‌های املایی، aliasing)، به چالش کشیدن فرض‌ها، یادداشت‌برداری از تلاش‌های انجام‌شده و استراحت کردن هنگام گیر افتادن تأکید شد.</li> <li> <strong>مسائل بهینه‌سازی:</strong> بهینه‌سازی به عنوان به حداکثر یا حداقل رساندن یک تابع با در نظر گرفتن محدودیت‌ها تعریف شد. مثال‌های آن شامل کوتاه‌ترین مسیر، فروشنده دوره‌گرد، بسته‌بندی در سطل، هم‌ترازی توالی‌ها و مسئله کوله‌پشتی است.</li> <li> <strong>مسئله کوله‌پشتی:</strong> تفاوت بین <strong>کوله‌پشتی پیوسته</strong> (که در آن الگوریتم حریصانه جواب می‌دهد) و <strong>کوله‌پشتی ۰-۱ یا گسسته</strong> (که در آن روش حریصانه شکست می‌خورد و جستجوی فراگیر باعث رشد نمایی زمان می‌شود) بررسی شد.</li> <li> <strong>مقدمه‌ای بر برنامه‌نویسی پویا:</strong> به عنوان راهی برای حل مسائل نمایی با تکیه بر زیرمسئله‌های هم‌پوشان و زیرساختارهای بهینه معرفی شد و از محاسبات تکراری فیبوناچی استاندارد به عنوان مثال انگیزه‌بخش استفاده کرد.</li> </ul> <hr> <h3 id="جلسه-۱۳-برنامهنویسی-پویا">جلسه ۱۳: برنامه‌نویسی پویا</h3> <ul> <li> <strong>مبانی برنامه‌نویسی پویا:</strong> بررسی می‌کند که چطور مموایزیشن با کش کردن نتایج محاسبه‌شده قبلی، جریمه زمانی نماییِ بازگشت ساده (مثل محاسبات فیبوناچی) را درمان می‌کند.</li> <li> <strong>اصول بنیادین:</strong> دو شرط اساسی برای برنامه‌نویسی پویا را برجسته می‌کند: <strong>زیرمسئله‌های هم‌پوشان</strong> و <strong>زیرساختار بهینه</strong>.</li> <li> <strong>مسئله کوله‌پشتی ۰-۱:</strong> توضیح می‌دهد که چطور یک درخت تصمیم جستجوی فراگیر (با پیچیدگی \(2^n\)) می‌تواند با استفاده از یک رویکرد بازگشتی مموایزشده (<code class="language-plaintext highlighter-rouge">max_val_fast</code>) بهینه شود و محاسبات مورد نیاز را از میلیون‌ها به هزاران مورد کاهش دهد.</li> </ul> <hr> <h3 id="جلسه-۱۴-زمان-شبهچندجملهای-pseudo-polynomial-time-و-کاهش-مسئله">جلسه ۱۴: زمان شبه‌چندجمله‌ای (Pseudo-Polynomial Time) و کاهش مسئله</h3> <ul> <li> <strong>زمان شبه‌چندجمله‌ای و موازنه‌ها:</strong> توضیح می‌دهد که راه‌حل‌های برنامه‌نویسی پویا در زمان شبه‌چندجمله‌ای (مثلاً \(O(n \times s)\)) اجرا می‌شوند و عملاً فضای حافظه را با زمان اجرا معامله می‌کنند.</li> <li> <strong>کاهش مسئله (Problem Reduction):</strong> بر ارزیابی این موضوع تأکید دارد که آیا یک چالش خاص در یک حوزه را می‌توان به یک مسئله استاندارد و شناخته‌شده (مثل کوتاه‌ترین مسیرها) نگاشت کرد تا از راه‌حل‌های موجود استفاده شود یا نه.</li> <li> <strong>مقدمه‌ای بر برنامه‌نویسی شیءگرا (OOP):</strong> سازمان‌دهی برنامه از طریق ماژول‌ها، کپسوله‌سازی (Encapsulation) و نحوه تعریف انواع داده انتزاعی سفارشی توسط کلاس‌ها را پوشش می‌دهد.</li> </ul> <hr> <h3 id="جلسه-۱۵-برنامهنویسی-شیءگرا-انواع-داده-انتزاعی-کپسولهسازی-و-سربارگذاری-عملگرها">جلسه ۱۵: برنامه‌نویسی شیءگرا، انواع داده انتزاعی، کپسوله‌سازی و سربارگذاری عملگرها</h3> <ul> <li> <strong>انواع داده انتزاعی (ADTs):</strong> به تفصیل شرح می‌دهد که چطور کلاس‌های تعریف‌شده توسط کاربر مثل الگوهایی عمل می‌کنند که داده‌ها و رفتارها را در یک بسته کنار هم قرار می‌دهند.</li> <li> <strong>سازوکارهای اصلی OOP:</strong> مقداردهی اولیه کلاس از طریق متد <code class="language-plaintext highlighter-rouge">__init__</code>، اشاره‌گرهای حافظه (<code class="language-plaintext highlighter-rouge">self</code>) و تفاوت بین برابری سطحی (شیء) و برابری عمیق (مقدار) را بررسی می‌کند.</li> <li> <strong>کپسوله‌سازی و سربارگذاری عملگرها:</strong> بر بهداشت محاسباتی (پنهان کردن داده‌ها از طریق متدهای دسترسی) تأکید می‌کند و نشان می‌دهد که چطور متدهای خاص (مثل <code class="language-plaintext highlighter-rouge">__str__</code>) امکان سربارگذاری عملگرها و ترکیب کلاس‌ها را فراهم می‌کنند.</li> </ul> <hr> <h3 id="جلسه-۱۶-سلسلهمراتب-کلاسها-و-وراثت-مجموعهها-و-تکرارگرها-iterators">جلسه ۱۶: سلسله‌مراتب کلاس‌ها و وراثت، مجموعه‌ها و تکرارگرها (Iterators)</h3> <ul> <li> <strong>سلسله‌مراتب کلاس‌ها و وراثت:</strong> توضیح می‌دهد که زیرکلاس‌ها چطور ویژگی‌ها و متدها را از ابرکلاس‌ها به ارث می‌برند و از <strong>بازنویسی (Overriding/Shadowing)</strong> برای تخصصی کردن رفتارها استفاده می‌کنند.</li> <li> <strong>مجموعه‌ها و تکرارگرها:</strong> نشان می‌دهد چطور می‌توان کلاس‌های سفارشی را با پیاده‌سازی متدهای خاصی مثل <code class="language-plaintext highlighter-rouge">__iter__</code> و <code class="language-plaintext highlighter-rouge">__next__</code> قابل تکرار (Iterable) کرد.</li> <li> <strong>موارد استفاده:</strong> اشاره می‌کند که برنامه‌نویسی شیءگرا به ویژه برای مدل‌سازی سیستم‌های پیچیده‌ای که از واحدهای متعامل زیادی تشکیل شده‌اند (مثل انسان‌ها یا مولکول‌ها) بسیار قدرتمند است.</li> </ul> <hr> <h3 id="جلسه-۱۷-حل-مسئله-محاسباتی-و-قدم-زدنهای-تصادفی-random-walks">جلسه ۱۷: حل مسئله محاسباتی و قدم زدن‌های تصادفی (Random Walks)</h3> <ul> <li> <strong>استراتژی‌های محاسباتی:</strong> بر حرکت به سمت تکنیک‌های عمومی برای حل مسائل سخت محاسباتی تمرکز دارد که شامل ساخت مدل‌های محاسباتی، سروکار داشتن با تصادفی بودن (مدل‌های تصادفی)، مصورسازی داده‌ها و ارزیابی شبیه‌سازی است.</li> <li> <strong>شبیه‌سازی قدم زدن تصادفی:</strong> سناریوی «دانشجوی مست» را بررسی می‌کند که به صورت تصادفی در چهار جهت حرکت می‌کند تا ببیند آیا فاصله مورد انتظار در طول زمان افزایش می‌یابد یا خیر (که شبیه‌سازی برخلاف شهود اولیه، ثابت می‌کند که بله، افزایش می‌یابد).</li> <li> <strong>طراحی شیءگرا:</strong> از انتزاع‌های کلاس در پایتون مثل <code class="language-plaintext highlighter-rouge">Location</code>، <code class="language-plaintext highlighter-rouge">CompassPoint</code>، <code class="language-plaintext highlighter-rouge">Field</code> و <code class="language-plaintext highlighter-rouge">Drunk</code> برای کپسوله کردن تمیز قوانین حرکت و مختصات استفاده می‌کند.</li> <li> <strong>مفاهیم برنامه‌نویسی:</strong> پارامترهای پیش‌فرض، شبه‌تصادفی بودن از طریق ماژول <code class="language-plaintext highlighter-rouge">random</code> و رسم نمودار داده‌ها با استفاده از Pylab را برجسته می‌کند.</li> </ul> <hr> <h3 id="جلسه-۱۸-ساختار-شبیهسازی-دیباگ-کردن-و-pylab">جلسه ۱۸: ساختار شبیه‌سازی، دیباگ کردن و Pylab</h3> <ul> <li> <strong>سینتکس متدها:</strong> تأکید می‌کند که جا انداختن پرانتزها (مثلاً <code class="language-plaintext highlighter-rouge">obj.method</code>) به جای اجرای متد، خود شیء متد را برمی‌گرداند که منجر به باگ‌های خاموش یا خطاهای نوع داده می‌شود.</li> <li> <strong>ساختار شبیه‌سازی:</strong> با استفاده از یک حلقه داخلی برای آزمایش‌های تکی، یک حلقه بیرونی برای آزمایش‌های متعدد و ارائه آماری از طریق نمودارها ساخته می‌شود.</li> <li> <strong>بهترین روش‌های دیباگ و رسم نمودار:</strong> پیشنهاد می‌کند برنامه را با مثال‌های ساده و شناخته‌شده تست کنید و محاسبات ریاضی (مثل مقسوم‌علیه‌های میانگین) را چک کنید. همچنین توصیه می‌کند همیشه محورهای نمودار را نام‌گذاری کنید، عنوان بگذارید و برای نمایش نمودارها <code class="language-plaintext highlighter-rouge">show()</code> را صدا بزنید.</li> <li> <strong>کاربردها و ابزارها:</strong> به کاربردهای دنیای واقعی قدم زدن‌های تصادفی (حرکت براونی، بازارهای سهام، زیست‌شناسی) اشاره می‌کند و آرایه‌های Pylab/NumPy را برای عملیات برداری ریاضی نقطه‌به‌نقطه معرفی می‌کند.</li> </ul> <hr> <h3 id="جلسه-۱۹-بازآفرینی-کد-refactoring-قدم-زدنهای-جهتدار-و-هدف-شبیهسازی">جلسه ۱۹: بازآفرینی کد (Refactoring)، قدم زدن‌های جهت‌دار و هدف شبیه‌سازی</h3> <ul> <li> <strong>طراحی کد و چندریختی (Polymorphism):</strong> ساختاردهی برنامه‌ها حول کلاس‌ها، تصمیم‌گیری‌ها را ایزوله می‌کند و استفاده از زیرکلاس‌ها یا پاس دادن انواع کلاس به عنوان پارامتر، به کد اجازه می‌دهد انواع مختلف اشیاء را به تمیزی مدیریت کند.</li> <li> <strong>انواع قدم زدن‌های تصادفی:</strong> قدم زدن‌های جهت‌دار (مثل «مست‌هایی که سردشان است» که در آن یک سوگیری کوچک، تفاوت تجمعی بزرگی ایجاد می‌کند)، قدم زدن‌های محدود به شرق-غرب و تغییرات فضایی مثل زمین‌های «مار و پله» که پیشرفت را کند می‌کنند، بررسی می‌شود.</li> <li> <strong>مصورسازی و توزیع‌ها:</strong> توصیه می‌کند داده‌ها را از زوایای مختلف (مسیرها، نمودارهای پراکندگی، هیستوگرام‌ها) ببینید و اشاره می‌کند که قدم زدن‌های بدون سوگیری معمولاً از توزیع نرمال (گوسی) پیروی می‌کنند.</li> <li> <strong>شبیه‌سازی‌های کامپیوتری:</strong> شبیه‌سازی‌ها که در طول پروژه منهتن متولد شدند، زمانی که راه‌حل‌های تحلیلی بسته غیرممکن هستند، به عنوان «ابزارهای آزمایشی» توصیفی عمل می‌کنند.</li> </ul> <hr> <h3 id="جلسه-۲۰-دستهبندی-شبیهسازیها-و-روشهای-مونت-کارلو-monte-carlo">جلسه ۲۰: دسته‌بندی شبیه‌سازی‌ها و روش‌های مونت کارلو (Monte Carlo)</h3> <ul> <li> <strong>دسته‌بندی مدل‌ها:</strong> شبیه‌سازی‌ها بر اساس اینکه تصادفی (Stochastic) یا قطعی (Deterministic)، ایستا یا پویا، و گسسته یا پیوسته باشند، دسته‌بندی می‌شوند.</li> <li> <strong>شبیه‌سازی‌های مونت کارلو:</strong> این روش که در سال ۱۹۴۹ توسط اولام و متروپلیس نام‌گذاری شد، بر آمار استنباطی تکیه دارد؛ جایی که یک نمونه تصادفی نماینده جمعیت بزرگ‌تری است (مثلاً مشاهده اینکه چطور افزایش تعداد آزمایش‌ها، درصدهای شیر یا خط آمدن سکه را تثبیت می‌کند).</li> <li> <strong>پیش‌بینی در برابر تخمین:</strong> شبیه‌سازی‌ها می‌توانند آینده را پیش‌بینی کنند یا وضعیت‌های نامعلوم فعلی را تخمین بزنند، هرچند سازندگان مدل باید اعتبارسنجی کنند که آیا شرایط گذشته بازتاب‌دهنده آینده هست یا نه.</li> <li>تخمین عدد \(\pi\) از طریق تصادفی‌سازی: از روش‌های دارت (محاط کردن یک دایره در یک مربع) برای حل مسائل غیرتصادفی استفاده می‌کند و نشان می‌دهد که شبیه‌سازی‌ها خیلی سریع به حوالی جواب درست می‌رسند اما برای دقت بالا به داده‌های بسیار زیادی نیاز دارند.</li> </ul> <hr> <h3 id="جلسه-۲۱-شبیهسازیهای-مونت-کارلو-رگرسیون-خطی-و-بیشبرازش-over-fitting">جلسه ۲۱: شبیه‌سازی‌های مونت کارلو، رگرسیون خطی و بیش‌برازش (Over-Fitting)</h3> <ul> <li> <strong>شبیه‌سازی‌های مونت کارلو و همگرایی:</strong> شبیه‌سازی‌های پرحجمی که به همگرایی پایدار می‌رسند، نشان می‌دهند که آمار شما تکرارپذیر است؛ اما اعتبار آماری لزوماً به معنای درست بودن مدل نیست. نتایج همیشه باید با واقعیت فیزیکی تطبیق داده شوند.</li> <li> <strong>مدل‌ها و کمترین مربعات (Least Squares):</strong> داده‌های دنیای واقعی به دلیل خطا به ندرت با تئوری مطابقت دارند. توابع هدف کمترین مربعات برای به حداقل رساندن مجذور اختلاف‌ها استفاده می‌شوند تا خطاهای مثبت و منفی همدیگر را خنثی نکنند.</li> <li>رگرسیون خطی و \(R^2\): رگرسیون خطی مدل‌ها را بر اساس <em>پارامترهای</em> خطی برازش می‌دهد که به آن اجازه می‌دهد شکل‌های غیرخطی مثل سهمی‌ها را هم مدیریت کند. ضریب تعیین (\(R^2\)) نسبت تغییرات پاسخ را که توسط مدل توضیح داده می‌شود اندازه‌گیری می‌کند، در حالی که تغییرات توضیح‌داده‌نشده می‌تواند ناشی از خطای آزمایش یا متغیرهای پنهان باشد.</li> <li> <strong>خطر بیش‌برازش (Over-Fitting):</strong> استفاده از چندجمله‌ای‌های مرتبه بالاتر و بیش از حد پیچیده، برازش دقیق‌تری روی داده‌های اولیه ایجاد می‌کند اما در برون‌یابی (پیش‌بینی داده‌های جدید) شکست می‌خورد؛ چون به جای روندهای واقعی، نویزهای تصادفی را یاد گرفته است.</li> </ul> <hr> <h3 id="جلسه-۲۲-توزیعها-احتمال-و-تلههای-آماری">جلسه ۲۲: توزیع‌ها، احتمال و تله‌های آماری</h3> <ul> <li> <strong>توزیع‌های احتمال:</strong> توزیع نرمال (گوسی) (که با میانگین و انحراف معیار توصیف می‌شود و از قانون تجربی پیروی می‌کند: حدود ۶۸٪ داده‌ها در فاصله ۱ انحراف معیار و حدود ۹۵٪ در فاصله ۲ انحراف معیار قرار می‌گیرند)، توزیع یکنواخت (Uniform) و توزیع نمایی (Exponential) (که معمولاً برای زمان‌های ورود استفاده می‌شود) را پوشش می‌دهد.</li> <li> <strong>شبیه‌سازی بازی‌های شانسی:</strong> شبیه‌سازی‌های ساده با کد، تحلیل احتمالات پیچیده و تست سناریوهای «چه می‌شود اگر» (مثل تاس‌های تقلبی) را بدون نیاز به ریاضیات دستی آسان می‌کنند.</li> <li> <strong>گناهان و تله‌های آماری:</strong> سوءاستفاده‌های رایج از داده‌ها را برجسته می‌کند؛ از جمله تکیه بر آمارهای خلاصه بدون دیدن داده‌های خام، فرض اینکه همبستگی به معنای علیت است (که اغلب ناشی از متغیرهای پنهان مثل وضعیت اجتماعی-اقتصادی است)، سوگیری عدم پاسخ‌دهی (نمونه‌های غیرمعرف) و ارائه داده‌ها خارج از بافت اصلی‌شان.</li> </ul> <hr> <h3 id="جلسه-۲۳-تلههای-آماری-شبیهسازی-بازار-سهام-و-طراحی-شیءگرا">جلسه ۲۳: تله‌های آماری، شبیه‌سازی بازار سهام و طراحی شیءگرا</h3> <ul> <li> <strong>مغالطه‌های آماری:</strong> خطاهای برون‌یابی داده و «مغالطه تیرانداز تگزاسی» (Texas Sharpshooter Fallacy) را مرور می‌کند؛ یعنی اشتباهِ پیدا کردن الگوها یا خوشه‌بندی‌های تصادفی پس از وقوع ماجرا و نتیجه‌گیری بر اساس آن‌ها.</li> <li> <strong>شبیه‌سازی بازار سهام:</strong> یک شبیه‌سازی برای مقایسه سبدهای سهام شاخصی (Indexed) در برابر سبدهای تحت مدیریت (Managed) در برابر مدل‌های اقتصادی بنیادین مثل فرضیه بازار کارا (EMH) و دیدگاه‌های سرمایه‌گذاری مبتنی بر مومنتوم معرفی می‌کند.</li> <li> <strong>جزئیات پیاده‌سازی در پایتون:</strong> از طراحی شیءگرا (سلسله‌مراتب‌هایی مثل <code class="language-plaintext highlighter-rouge">Stock</code> و <code class="language-plaintext highlighter-rouge">Market</code>)، توابع لامبدا برای تخصیص توزیع‌های نوسان تصادفی و مدل‌سازی ضربی برای قیمت سهام استفاده می‌کند؛ زیرا تغییرات قیمت متناسب با ارزش فعلی مقیاس می‌شوند.</li> </ul> <hr> <h3 id="جلسه-۲۴-جوهره-اصلی-علوم-کامپیوتر-و-مرور-دوره">جلسه ۲۴: جوهره اصلی علوم کامپیوتر و مرور دوره</h3> <ul> <li> <strong>تفکر محاسباتی:</strong> تفکر محاسباتی را به عنوان یک رشته تجربی تعریف می‌کند که شامل انتزاع‌ها، آزمایش‌های محاسباتی، پیاده‌سازی بهینه و اعتبارسنجی دقیق است. کد مثل یک «سنگ محک حقیقت» عمل می‌کند که کارهای ناقص و دارای ایراد را فوراً لو می‌دهد.</li> <li> <strong>کاربردهای دنیای واقعی:</strong> کاربرد یادگیری ماشین، الگوریتم‌ها و پردازش سیگنال در پزشکی، مثل تشخیص زودهنگام حملات صرع و پیش‌بینی رویدادهای قلبی را برجسته می‌کند.</li> <li> <strong>دستاوردهای دوره:</strong> حوزه‌های تمرکز اصلی این ترم را مرور می‌کند: نمادگذاری پایتون، تست و دیباگ سیستماتیک، فرمول‌بندی و کاهش مسئله، طراحی الگوریتم (حریصانه، تقسیم و غلبه، برنامه‌نویسی پویا، نماد Big-O) و شبیه‌سازی‌های تصادفی.</li> <li> <strong>قدم‌های بعدی:</strong> مسیرهای ادامه‌دار مثل دوره‌های رباتیک، هوش مصنوعی، مهندسی نرم‌افزار و الگوریتم‌ها را پیشنهاد می‌دهد.</li> </ul> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 . Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-درباره-ما",
+    title: "درباره ما",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-وبلاگ",
+          title: "وبلاگ",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-پروژه-ها",
+          title: "پروژه‌ها",
+          description: "مجموعه‌ای از پروژه‌های عملی، کدها و تمرین‌های آموزشی علوم کامپیوتر.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-کدها",
+          title: "کدها",
+          description: "فهرست پوشه های کد در گیت هاب، تمرین‌ها و پروژه‌های آموزشی.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-دوره-ها",
+          title: "دوره‌ها",
+          description: "فهرست دوره‌های رایگان مرتبط، منابع، جزوه‌ها و مطالب آموزشی.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/courses/";
+          },
+        },{id: "nav-مقالات",
+          title: "مقالات",
+          description: "فهرست مقالات و انتشارات علمی به ترتیب زمانی معکوس.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "dropdown-تازه-ها",
+              title: "تازه‌ها",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/news/";
+              },
+            },{id: "dropdown-کتابها",
+              title: "کتابها",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/books/";
+              },
+            },{id: "dropdown-وبلاگ",
+              title: "وبلاگ",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/blog/";
+              },
+            },{id: "post-a-post-with-marimo-snippets",
+        
+          title: "a post with marimo snippets",
+        
+        description: "running Python in the browser with marimo",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/marimo/";
+          
+        },
+      },{id: "post-a-post-with-plotly-js",
+        
+          title: "a post with plotly.js",
+        
+        description: "this is what included plotly.js code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/plotly/";
+          
+        },
+      },{id: "post-a-post-with-image-galleries",
+        
+          title: "a post with image galleries",
+        
+        description: "this is what included image galleries could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/photo-gallery/";
+          
+        },
+      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+        
+          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
+          
+        },
+      },{id: "post-a-post-with-tabs",
+        
+          title: "a post with tabs",
+        
+        description: "this is what included tabs in a post could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/tabs/";
+          
+        },
+      },{id: "post-a-post-with-typograms",
+        
+          title: "a post with typograms",
+        
+        description: "this is what included typograms code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/typograms/";
+          
+        },
+      },{id: "post-a-post-that-can-be-cited",
+        
+          title: "a post that can be cited",
+        
+        description: "this is what a post that can be cited looks like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/post-citation/";
+          
+        },
+      },{id: "post-a-post-with-pseudo-code",
+        
+          title: "a post with pseudo code",
+        
+        description: "this is what included pseudo code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/pseudocode/";
+          
+        },
+      },{id: "post-a-post-with-code-diff",
+        
+          title: "a post with code diff",
+        
+        description: "this is how you can display code diffs",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/code-diff/";
+          
+        },
+      },{id: "post-a-post-with-advanced-image-components",
+        
+          title: "a post with advanced image components",
+        
+        description: "this is what advanced image components could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/advanced-images/";
+          
+        },
+      },{id: "post-a-post-with-vega-lite",
+        
+          title: "a post with vega lite",
+        
+        description: "this is what included vega lite code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/vega-lite/";
+          
+        },
+      },{id: "post-a-post-with-geojson",
+        
+          title: "a post with geojson",
+        
+        description: "this is what included geojson code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/geojson-map/";
+          
+        },
+      },{id: "post-a-post-with-echarts",
+        
+          title: "a post with echarts",
+        
+        description: "this is what included echarts code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/echarts/";
+          
+        },
+      },{id: "post-a-post-with-chart-js",
+        
+          title: "a post with chart.js",
+        
+        description: "this is what included chart.js code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/chartjs/";
+          
+        },
+      },{id: "post-a-post-with-tikzjax",
+        
+          title: "a post with TikZJax",
+        
+        description: "this is what included TikZ code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/tikzjax/";
+          
+        },
+      },{id: "post-a-post-with-bibliography",
+        
+          title: "a post with bibliography",
+        
+        description: "an example of a blog post with bibliography",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/post-bibliography/";
+          
+        },
+      },{id: "post-a-post-with-jupyter-notebook",
+        
+          title: "a post with jupyter notebook",
+        
+        description: "an example of a blog post with jupyter notebook",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/jupyter-notebook/";
+          
+        },
+      },{id: "post-a-post-with-custom-blockquotes",
+        
+          title: "a post with custom blockquotes",
+        
+        description: "an example of a blog post with custom blockquotes",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/custom-blockquotes/";
+          
+        },
+      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
+        
+          title: "a post with table of contents on a sidebar",
+        
+        description: "an example of a blog post with table of contents on a sidebar",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/sidebar-table-of-contents/";
+          
+        },
+      },{id: "post-a-post-with-audios",
+        
+          title: "a post with audios",
+        
+        description: "this is what included audios could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/audios/";
+          
+        },
+      },{id: "post-a-post-with-videos",
+        
+          title: "a post with videos",
+        
+        description: "this is what included videos could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/videos/";
+          
+        },
+      },{id: "post-displaying-beautiful-interactive-tables",
+        
+          title: "displaying beautiful interactive tables",
+        
+        description: "an example of how to use interactive tables in al-folio",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/tables/";
+          
+        },
+      },{id: "post-a-post-with-table-of-contents",
+        
+          title: "a post with table of contents",
+        
+        description: "an example of a blog post with table of contents",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2023/table-of-contents/";
+          
+        },
+      },{id: "post-a-post-with-giscus-comments",
+        
+          title: "a post with giscus comments",
+        
+        description: "an example of a blog post with giscus comments",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2022/giscus-comments/";
+          
+        },
+      },{id: "post-یک-نوشتهٔ-راست-چین",
+        
+          title: "یک نوشتهٔ راست‌چین",
+        
+        description: "نمونه‌ای از پشتیبانی زبان‌های راست‌چین",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2022/rtl/";
+          
+        },
+      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
+        
+          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
+          
+        },
+      },{id: "post-a-post-with-redirect",
+        
+          title: "a post with redirect",
+        
+        description: "you can also redirect to assets like pdf",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/assets/pdf/example_pdf.pdf";
+          
+        },
+      },{id: "post-a-post-with-diagrams",
+        
+          title: "a post with diagrams",
+        
+        description: "an example of a blog post with diagrams",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2021/diagrams/";
+          
+        },
+      },{id: "post-a-distill-style-blog-post",
+        
+          title: "a distill-style blog post",
+        
+        description: "an example of a distill-style blog post and main elements",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2021/distill/";
+          
+        },
+      },{id: "post-a-post-with-twitter",
+        
+          title: "a post with twitter",
+        
+        description: "an example of a blog post with twitter",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2020/twitter/";
+          
+        },
+      },{id: "post-a-post-with-disqus-comments",
+        
+          title: "a post with disqus comments",
+        
+        description: "an example of a blog post with disqus comments",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2015/disqus-comments/";
+          
+        },
+      },{id: "post-a-post-with-math",
+        
+          title: "a post with math",
+        
+        description: "an example of a blog post with some math",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2015/math/";
+          
+        },
+      },{id: "post-a-post-with-code",
+        
+          title: "a post with code",
+        
+        description: "an example of a blog post with some code",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2015/code/";
+          
+        },
+      },{id: "post-a-post-with-images",
+        
+          title: "a post with images",
+        
+        description: "this is what included images could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2015/images/";
+          
+        },
+      },{id: "post-a-post-with-formatting-and-links",
+        
+          title: "a post with formatting and links",
+        
+        description: "march & april, looking forward to summer",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2015/formatting-and-links/";
+          
+        },
+      },{id: "books-the-godfather",
+          title: 'The Godfather',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_godfather/";
+            },},{id: "news-وب-سایت-آکادمی-پروفسور-فری-براه-افتاد",
+          title: 'وب سایت آکادمی پروفسور فری براه افتاد.',
+          description: "",
+          section: "News",},{id: "news-آغاز-به-کار-رسمی-وب-سایت-آکادمی-پروفسور-فری",
+          title: 'آغاز به کار رسمی وب‌سایت آکادمی پروفسور فری',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2/";
+            },},{id: "news-اولین-دوره-آموزشی-رایگان-در-بخش-دوره-ها-معرفی-شد-sparkles-smile",
+          title: 'اولین دوره آموزشی رایگان در بخش دوره ها معرفی شد <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "projects-پروژه-های-آموزشی-۱",
+          title: 'پروژه‌های آموزشی ۱',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_project/";
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_project/";
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_project/";
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
+            },},{id: "projects-project-7",
+          title: 'project 7',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_project/";
+            },},{id: "projects-project-8",
+          title: 'project 8',
+          description: "an other project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_project/";
+            },},{id: "projects-project-9",
+          title: 'project 9',
+          description: "another project with an image 🎉",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_project/";
+            },},{id: "teachings-مقدمه-ای-بر-علوم-کامپیوتر-و-برنامه-نویسی-پاییز-۲۰۰۸",
+          title: 'مقدمه‌ای بر علوم کامپیوتر و برنامه‌نویسی (پاییز ۲۰۰۸)',
+          description: "دوره جامع و پایه علوم کامپیوتر و برنامه‌نویسی پایتون با تمرکز بر تفکر محاسباتی، الگوریتم‌ها و شبیه‌سازی، تدریس‌شده توسط پروفسور اریک گریمسون و پروفسور جان گوتاگ در MIT.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/MIT-600-Intro-to-Computer-Science-and-Programming-Fall-2008/";
+            },},{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/data-science-fundamentals/";
+            },},{id: "teachings-introduction-to-machine-learning",
+          title: 'Introduction to Machine Learning',
+          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/introduction-to-machine-learning/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%66%65%72%69@%66%65%72%69%61%63%61%64%65%6D%79.%67%69%74%68%75%62.%69%6F", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/feed.xml", "_blank");
+        },
+      },{
+        id: 'social-custom_social',
+        title: 'Custom_social',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.youtube.com/@FeriAcademy", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
