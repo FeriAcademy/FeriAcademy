@@ -83,6 +83,14 @@ schedule:
         url: /assets/pdf/example_pdf.pdf
       - name: Coding Lab
         url: https://github.com/
+videos:
+  - url: https://www.youtube.com/watch?v=k6U-i4gXkLM&list=PL4C4720A6F225E074&index=1
+    title: Lecture 1 Dynamic Programming, Memoization, and Optimization
+  - url: https://www.youtube.com/watch?v=Pij6J0HsYFA&list=PL4C4720A6F225E074&index=2
+    title: Lecture 2 Introduction to Python Basics
+  - url: https://www.youtube.com/watch?v=X6ilT3uUOBo&list=PL4C4720A6F225E074&index=3
+    title: Lecture 3 Advanced Iteration and Programming Style
+
 ---
 
 ## Course Overview
@@ -93,6 +101,10 @@ This introductory course on machine learning covers fundamental concepts and alg
 - Implement basic machine learning algorithms
 - Evaluate and compare model performance
 - Apply machine learning techniques to real-world problems
+
+---
+{% include video-series.html %}
+---
 
 ## Prerequisites
 

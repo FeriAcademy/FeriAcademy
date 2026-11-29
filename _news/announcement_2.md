@@ -1,33 +1,33 @@
 ---
 layout: post
-title: A long announcement with details
-date: 2015-11-07 16:11:00-0400
+title: آغاز به کار رسمی وب‌سایت آکادمی پروفسور فری
+date: 2026-11-29 16:00:00+0330
 inline: false
 related_posts: false
 ---
 
-Announcements and news can be much longer than just quick inline posts. In fact, they can have all the features available for the standard blog posts. See below.
+خوشحالیم که آغاز به کار رسمی وب‌سایت جدید **آکادمی پروفسور فری** را اعلام کنیم؛ فضایی برای یادگیری عمیق، رایگان و ساختارمند علوم کامپیوتر و برنامه‌نویسی به زبان فارسی.
 
 ---
 
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
+هدف اصلی از راه‌اندازی این وب‌سایت، ایجاد یک مرجع منظم و بدون حاشیه برای دانشجویان، علاقه‌مندان به کدنویسی و تمام کسانی است که می‌خواهند مفاهیم پایه و پیشرفته علوم کامپیوتر را فراتر از حفظ کردن سینتکس زبان‌ها یاد بگیرند. در آکادمی پروفسور فری تمرکز ما بر **تفکر محاسباتی**، حل مسئله و دسترسی آزاد به محتوای باکیفیت آموزشی است.
 
-#### Hipster list
+#### در وب‌سایت جدید چه بخش‌هایی در دسترس است؟
 
 <ul>
-    <li>brunch</li>
-    <li>fixie</li>
-    <li>raybans</li>
-    <li>messenger bag</li>
+  <li><strong>دوره‌ها:</strong> فهرست دوره‌های رایگان و استاندارد دانشگاهی همراه با پخش‌کننده ویدیویی جلسات و جزوه‌های فارسی</li>
+  <li><strong>بلاگ:</strong> یادداشت‌های آموزشی، تحلیل الگوریتم‌ها و راهنماهای کاربردی برنامه‌نویسی</li>
+  <li><strong>پروژه‌ها و مخازن:</strong> کدهای نمونه، تمرین‌ها و پروژه‌های متن‌باز مرتبط با مباحث درسی</li>
+  <li><strong>انتشارات:</strong> مقالات و منابع علمی مرتبط</li>
 </ul>
 
-Hoodie Thundercats retro, tote bag 8-bit Godard craft beer gastropub. Truffaut Tumblr taxidermy, raw denim Kickstarter sartorial dreamcatcher. Quinoa chambray slow-carb salvia readymade, bicycle rights 90's yr typewriter selfies letterpress cardigan vegan.
+با انتشار اولین دوره در بخش <a href="/courses/">دوره‌ها</a> (مقدمه علوم کامپیوتر و برنامه‌نویسی MIT 6.00)، مسیر تولید و ترجمه محتوای آموزشی در این پلتفرم رسماً کلید خورده است و به‌مرور دوره‌ها و مطالب جدیدتری نیز به آن اضافه خواهد شد.
 
 ---
 
-Pug heirloom High Life vinyl swag, single-origin coffee four dollar toast taxidermy reprehenderit fap distillery master cleanse locavore. Est anim sapiente leggings Brooklyn ea. Thundercats locavore excepteur veniam eiusmod. Raw denim Truffaut Schlitz, migas sapiente Portland VHS twee Bushwick Marfa typewriter retro id keytar.
+یادگیری علوم کامپیوتر زمانی لذت‌بخش و ماندگار می‌شود که مفاهیم بنیادی را به‌درستی درک کنیم و آن‌ها را در عمل به کار ببریم.
 
-> We do not grow absolutely, chronologically. We grow sometimes in one dimension, and not in another, unevenly. We grow partially. We are relative. We are mature in one realm, childish in another.
-> —Anais Nin
+> ما به‌صورت مطلق و خطی رشد نمی‌کنیم؛ گاهی در یک بُعد رشد می‌کنیم و در بُعدی دیگر نه. یادگیری و رشد همیشه تدریجی و پویاست.
+> — آنائیس نین
 
-Fap aliqua qui, scenester pug Echo Park polaroid irony shabby chic ex cardigan church-key Odd Future accusamus. Blog stumptown sartorial squid, gastropub duis aesthetic Truffaut vero. Pinterest tilde twee, odio mumblecore jean shorts lumbersexual.
+از همراهی شما در این مسیر سپاسگزاریم. پیشنهادها و دیدگاه‌های خود را برای بهبود محتوا و دوره‌های آینده با ما در میان بگذارید.
