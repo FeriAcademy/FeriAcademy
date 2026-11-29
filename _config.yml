@@ -547,7 +547,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&family=Roboto:300,400,500,700&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&family=Roboto:300,400,500,700&family=Lalezar&display=swap"
   highlightjs:
     integrity:
       css:

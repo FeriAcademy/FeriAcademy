@@ -7,11 +7,10 @@ lang: fa
 
 profile:
   align: left # In RTL mode, aligning left places the image nicely opposite the right-aligned text
-  image: prof_pic.jpg
-  image_circular: false
+  image: feri.png
+  image_circular: true
   more_info: >
     <p>آکادمی پروفسور فری</p>
-    <p>مدرس علوم کامپیوتر و برنامه‌نویسی</p>
 
 selected_papers: false # Disabled since this is for YouTube/coding projects
 social: true # Shows your YouTube, GitHub, and social icons at the bottom
