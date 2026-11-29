@@ -1,5 +1,5 @@
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+زندگی‌نامه خود را اینجا بنویسید و خودتان را به مخاطبان معرفی کنید. می‌توانید به [شبکه اجتماعی یا انجمن](https://www.reddit.com) مورد علاقه‌تان لینک بدهید و تصویر پروفایل خود را نیز اضافه کنید؛ کافی است فایل تصویر را با نام `prof_pic.jpg` در پوشه `img/` قرار دهید.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+نشانی، اطلاعات تماس یا توضیحات تکمیلی را زیر تصویر خود وارد کنید. همچنین می‌توانید هر یک از این بخش‌ها را از طریق ویژگی `profile` در بخش تنظیمات بالای فایل `_pages/about.md` غیرفعال کنید. با ویرایش فایل `_bibliography/papers.bib`، صفحه [انتشارات](/publications/) به‌صورت خودکار ساخته می‌شود.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+لینک شبکه‌های اجتماعی خود را نیز اضافه کنید. این قالب از آیکون‌های [Font Awesome](https://fontawesome.com/) و [Academicons](https://jpswalsh.github.io/academicons/) پشتیبانی می‌کند و می‌توانید هر کدام را که نیاز ندارید غیرفعال کنید.

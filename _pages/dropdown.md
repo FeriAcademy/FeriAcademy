@@ -1,13 +1,16 @@
 ---
 layout: page
-title: submenus
+title: منابع
 nav: true
 nav_order: 8
 dropdown: true
 children:
-  - title: bookshelf
+  - title: تازه‌ها
+    permalink: /news/
+  - title: divider
+  - title: کتابها
     permalink: /books/
   - title: divider
-  - title: blog
+  - title: وبلاگ
     permalink: /blog/
 ---
