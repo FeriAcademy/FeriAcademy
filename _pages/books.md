@@ -1,13 +1,14 @@
 ---
 layout: book-shelf
-title: bookshelf
+title: قفسه کتاب
 permalink: /books/
+lang: fa
 nav: false
 collection: books
 ---
 
-> What an astonishing thing a book is. It's a flat object made from a tree with flexible parts on which are imprinted lots of funny dark squiggles. But one glance at it and you're inside the mind of another person, maybe somebody dead for thousands of years. Across the millennia, an author is speaking clearly and silently inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people who never knew each other, citizens of distant epochs. Books break the shackles of time. A book is proof that humans are capable of working magic.
+> کتاب چه پدیده شگفت‌انگیزی است! جسمی مسطح ساخته‌شده از درخت با بخش‌های انعطاف‌پذیر که نقش‌های تیره و عجیبی روی آن چاپ شده است. اما با یک نگاه به آن، وارد ذهن انسان دیگری می‌شوید؛ کسی که شاید هزاران سال پیش از دنیا رفته باشد. نویسنده در گذر هزاره‌ها، بی‌صدا اما رسا در ذهن شما و مستقیم با خود شما سخن می‌گوید. خط و نوشتن شاید بزرگ‌ترین اختراع بشر باشد که انسان‌هایی را که هرگز یکدیگر را ندیده‌اند، از دوران‌های دور، به هم پیوند می‌دهد. کتاب‌ها زنجیر زمان را می‌شکنند و گواه آن‌اند که انسان توان خلق جادو را دارد.
 >
-> -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
+> -- کارل سیگن، کیهان (Cosmos)، بخش ۱۱: تداوم حافظه (۱۹۸۰)
 
-## Books that I am reading, have read, or will read
+## کتاب‌هایی که می‌خوانم، خوانده‌ام یا خواهم خواند
